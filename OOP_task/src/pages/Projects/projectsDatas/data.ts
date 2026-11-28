@@ -81,7 +81,7 @@ export const publishingDatas: Data[] = [
         preview: AIBoardPreview,
         projectName: "AI-BOARD Prototype",
         projectInfo: "A community board prototype covering the post list, editor, post detail, and an AI dashboard mockup.",
-        techStacks: ["HTML", "CSS", "JavaScript"],
+        techStacks: ["HTML", "CSS"],
         explanation: "I implemented a shared sidebar, table, form, and card layouts. A small JavaScript handler switches between the four screens.",
         gitLink: "https://github.com/binaryhamin/publishing_project",
     },

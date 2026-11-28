@@ -18,7 +18,7 @@ const WideProjectCard = ({
     return (
         <article className={`scroll-mt-6 grid overflow-hidden border border-line rounded-[18px] bg-surface
             grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] target:border-mint phone:grid-cols-1
-            motion-safe:supports-[animation-timeline:view()]:project-reveal ${className}`} id={anchor}>
+            motion-safe:project-reveal motion-safe:transition-transform motion-safe:hover:-translate-y-1 ${className}`} id={anchor}>
             <Preview/>
             <div className="self-center p-[clamp(22px,3.8vw,54px)] tablet:p-[clamp(22px,4vw,38px)]">
                 <h3 className="mb-3 text-[clamp(1.45rem,3vw,2.4rem)] tracking-[-.056em] leading-[1.1] font-bold">{projectName}</h3>

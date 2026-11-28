@@ -9,11 +9,10 @@ const Projects = ()=>{
     return (
         <>
             <Header/>
-            <main id="main-content">
+            <main className="motion-safe:overflow-x-clip" id="main-content">
                 <section className="page-frame py-[clamp(34px,5vw,70px)] scroll-mt-6" id="projects" aria-labelledby="projects-title">
                     <ProjectsHeader/>
 
-                    {/* TODO: 카테고리 섹션의 제목과 공통 래퍼를 분리하고, Games의 카드 그리드를 레이아웃 옵션으로 두기 */}
                     <div className="grid gap-[clamp(44px,5.5vw,80px)]">
                         <section className="group scroll-mt-6" id="web-project" aria-labelledby="web-title">
                             <h2 className="mb-[clamp(18px,2.4vw,30px)] text-[clamp(1.32rem,2.1vw,1.85rem)] tracking-[-.045em] leading-[1.15] group-target:text-mint font-bold" id="web-title">Web development</h2>

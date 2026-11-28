@@ -16,7 +16,8 @@ const GameProjectCard = ({
 
     return (
         <article
-            className={`${anchorClassName}grid overflow-hidden border border-line rounded-[18px] bg-surface target:border-mint motion-safe:supports-[animation-timeline:view()]:project-reveal`}
+            className={`${anchorClassName}grid overflow-hidden border border-line rounded-[18px] bg-surface target:border-mint
+                motion-safe:project-reveal motion-safe:transition-transform motion-safe:hover:-translate-y-1`}
             id={anchor}
         >
             <Preview />

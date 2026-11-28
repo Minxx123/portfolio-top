@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+    --color-page: #0c1017;
+    --color-surface: #121923;
+    --color-ink: #edf1f7;
+    --color-muted: #aab6c8;
+    --color-mint: #8ce5ca;
+    --color-mint-bright: #b2f1df;
+    --color-line: #2a3646;
+    --font-sans: "Helvetica Neue", Arial, sans-serif;
+    --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    --spacing-gutter: clamp(20px, 4vw, 56px);
+    --animate-rise-in: rise-in 680ms cubic-bezier(.2, .7, .3, 1) backwards;
+    --animate-settle-in: settle-in 900ms cubic-bezier(.2, .7, .3, 1) 210ms backwards;
+
+    @keyframes rise-in {
+        from {
+            opacity: .35;
+            transform: translateY(14px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes settle-in {
+        from {
+            transform: translateY(13px) rotate(1deg) scale(.94);
+        }
+
+        to {
+            transform: translateY(0) rotate(-5deg) scale(1);
+        }
+    }
+        }
+        @custom-variant tablet (@media (max-width: 980px));
+        @custom-variant phone (@media (max-width: 720px));
+        @custom-variant narrow (@media (max-width: 360px));
+
+        @utility page-frame {
+            width: min(100% - 2 * var(--spacing-gutter), 1200px);
+            @apply mx-auto;
+        }
+
+        @utility focus-ring {
+            @apply outline-2 outline-mint outline-offset-[5px];
+        }
+
+        @utility project-reveal {
+            @apply animate-rise-in;
+            animation-timeline: view();
+            animation-range: entry;
+        }
+
+        @utility brand-mark {
+            &::before {
+                content: "";
+                width: .9em;
+                aspect-ratio: 1.12;
+                background: linear-gradient(145deg, var(--color-mint-bright), var(--color-mint));
+                clip-path: polygon(0 100%, 0 0, 19% 0, 50% 48%, 81% 0, 100% 0, 100% 100%, 79% 100%, 79% 38%, 50% 81%, 21% 38%, 21% 100%);
+            }
+        }

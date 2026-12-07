@@ -13,8 +13,7 @@ function App() {
         <Route path="/projects" element={<Projects/>}/>
       </Routes>
     </div>
-
   )
 }
 
-export default App
+export default App; 

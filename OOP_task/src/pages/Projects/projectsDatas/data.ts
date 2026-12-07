@@ -47,7 +47,7 @@ export const gameDatas: GameData[] = [
         gameType: "Browser game",
         projectName: "Snake",
         projectInfo: "A grid-based browser game with keyboard controls, score tracking, and a high score saved on the device.",
-        techStacks: ["JavaScript", "CSS Grid", "localStorage"],
+        techStacks: ["Python", "Pygame"],
         explanation: "A timed loop updates movement, grows the snake when it reaches food, and ends the round on wall or body collisions.",
         gitLink: "https://github.com/binaryhamin/Snake-Game",
     },

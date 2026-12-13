@@ -4,6 +4,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/OOP_Task/',
+  base: '/portfolio-top/',
   plugins: [react(), tailwindcss()],
 })
